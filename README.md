@@ -6,9 +6,12 @@ A full-stack web application for digital event management, designed specifically
 
 **URL**: [https://moonstone.medicaps.ac.in/](https://moonstone.medicaps.ac.in/)
 
+**Combined Repository**: https://github.com/StudentDeveloperCommunity/MoonstoneBackend.git
+
 **Deployment Period**: February 10, 2026 – Present
 
-**Developed By**: Student Developers Community
+**Backend Developer & Deployment Lead**: Avdhesh Bhadoriya
+**Development Team**: Student Developers Community
 
 ---
 
@@ -18,7 +21,7 @@ A full-stack web application for digital event management, designed specifically
 The annual cultural festival traditionally depended on manual, paper-based registrations managed independently by each student club. Students had to queue at multiple desks, submit cash or offline payments, and collect handwritten receipts. Organizers dealt with fragmented data, delayed payment tracking, duplicate entries, and heavy administrative workload. Transparency was minimal and real-time participation visibility was non-existent.
 
 ### Solution Implemented
-Moonstone is a full-stack web application that completely digitized the event lifecycle. Students can browse a centralized event catalogue, register instantly without login, upload payment proof, and track their registration status in real time. Administrators use a secure role-based dashboard (Club Admin & Master Admin) for event management, payment verification via UTR, and live reporting.
+Moonstone is a full-stack web application that completely digitized the event lifecycle. **Backend architecture and API development led by Avdhesh Bhadoriya**, who built the complete server-side infrastructure including authentication, database design, payment verification systems, and deployment management. Students can browse a centralized event catalogue, register instantly without login, upload payment proof, and track their registration status in real time. Administrators use a secure role-based dashboard (Club Admin & Master Admin) for event management, payment verification via UTR, and live reporting.
 
 ---
 
@@ -169,7 +172,12 @@ Moonstone has delivered a production-proven, reusable digital event management f
 
 ## 👥 Development Team
 
-**Student Developers Community** - A team of passionate student developers dedicated to creating innovative solutions for educational institutions.
+**Lead Developer: Avdhesh Bhadoriya**
+- Developed the complete backend architecture and API implementation
+- Managed the entire deployment phase and infrastructure setup
+- Implemented core functionality including authentication, database design, and payment verification
+
+**Student Developers Community** - A collaborative team of student developers contributing to frontend development and project coordination.
 
 ---
 
