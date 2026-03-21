@@ -4,8 +4,6 @@ const bcrypt = require("bcrypt");
 const testAuth = async (req, res) => {
   try {
     console.log("=== Testing Auth ===");
-    
-    // Test 1: Check if we can find admin
     const admin = await Admin.findOne({ email: "master@moonstone.com" });
     console.log("Admin found:", !!admin);
     
